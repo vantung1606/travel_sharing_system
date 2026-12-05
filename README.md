@@ -1,4 +1,4 @@
-# Wayfare — Hệ thống Chia sẻ Hành trình Du lịch Thông minh (Travel Sharing System)
+# Wayfare — Hệ thống kết nối và chia sẻ du lịch (Travel Sharing System)
 
 Kho lưu trữ tổng hợp (Umbrella Repository) liên kết đầy đủ 3 thành phần mã nguồn của đồ án tốt nghiệp **Wayfare**:
 
