@@ -1,0 +1,12 @@
+[submodule "travel_backend"]
+	path = travel_backend
+	url = https://github.com/vantung1606/travel_sharing_backend.git
+	branch = develop
+[submodule "travel_frontend"]
+	path = travel_frontend
+	url = https://github.com/vantung1606/travel_sharing_frontend.git
+	branch = develop
+[submodule "travel_mobile"]
+	path = travel_mobile
+	url = https://github.com/vantung1606/travel_sharing_mobile.git
+	branch = develop
